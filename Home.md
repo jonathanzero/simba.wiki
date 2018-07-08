@@ -1,3 +1,3 @@
-# Welcome to the Official WIKI of the Simba Bot. 
+# Official WIKI of the Simba Discord Bot. 
 
 
